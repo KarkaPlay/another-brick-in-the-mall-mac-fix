@@ -1,5 +1,7 @@
 # How to play Another Brick in the Mall on Mac
 
+Update for WineMetalGL 4.2.0: The release fixes the startup crash and enables x87 acceleration automatically for this game. Try 4.2.0 or later with the original game files first. The steps below are the workaround I tested on 4.1.0.
+
 A simple guide to running **Another Brick in the Mall** on Apple Silicon Macs using CrossOver and WineMetalGL.
 
 This guide fixes two major compatibility issues:
